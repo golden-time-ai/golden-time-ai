@@ -1,6 +1,7 @@
 import io
 from typing import Tuple, Optional
-from PIL import Image
+import numpy as np
+from PIL import Image, ImageFilter
 import torch
 from torchvision import transforms
 from fastapi import HTTPException, status
@@ -66,6 +67,33 @@ class ImageService:
                 status_code=status.HTTP_400_BAD_REQUEST,
                 detail="Tệp ảnh bị hỏng hoặc không thể giải mã nội dung ảnh.",
             )
+
+    def assess_input_quality(self, image: Image.Image) -> Tuple[bool, Optional[str]]:
+        """
+        V1.1 Input Quality Guard: phát hiện nhanh ảnh đen, ảnh trắng
+        hoặc ảnh nhiễu ngẫu nhiên nặng trước khi đưa vào mô hình phân loại.
+        """
+        thumb = image.resize((128, 128))
+        gray = np.asarray(thumb.convert("L"), dtype=np.float32)
+        mean_luma = float(gray.mean())
+        std_luma = float(gray.std())
+
+        if mean_luma < 18.0 and std_luma < 15.0:
+            return False, "Ảnh quá tối hoặc toàn màu đen, không thấy rõ trái cây."
+        if mean_luma > 242.0 and std_luma < 15.0:
+            return False, "Ảnh quá sáng hoặc toàn màu trắng, không thấy rõ trái cây."
+
+        # Phát hiện nhiễu ngẫu nhiên nặng trên vùng ảnh gốc (trước khi resize làm mượt)
+        w, h = image.size
+        crop_box = (0, 0, min(w, 256), min(h, 256))
+        orig_gray_img = image.crop(crop_box).convert("L")
+        orig_gray = np.asarray(orig_gray_img, dtype=np.float32)
+        orig_med = np.asarray(orig_gray_img.filter(ImageFilter.MedianFilter(size=3)), dtype=np.float32)
+        heavy_noise_ratio = float((np.abs(orig_gray - orig_med) > 35.0).mean())
+        if heavy_noise_ratio > 0.35:
+            return False, "Ảnh bị nhiễu quá nặng, không thể nhận diện loại trái cây."
+
+        return True, None
 
     def preprocess_for_model(self, image: Image.Image, device: str = "cpu") -> torch.Tensor:
         """Chuyển đổi PIL Image sang PyTorch Tensor chuẩn hóa (1, 3, 224, 224)."""

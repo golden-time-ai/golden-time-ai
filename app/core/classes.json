@@ -14,7 +14,7 @@
     "class_id": "cam_sanh",
     "display_name": "Cam sành",
     "folder_name": "cam_sanh",
-    "aliases": ["cam", "orange", "citrus"],
+    "aliases": ["cam", "orange"],
     "profile": {
       "ripeness_type": "citrus",
       "sweetness_default": "Chua ngọt mọng nước",
@@ -190,7 +190,7 @@
     "class_id": "mang_cau",
     "display_name": "Mãng cầu",
     "folder_name": "mang_cau",
-    "aliases": ["custard_apple", "soursop", "na", "mang_cau_ta"],
+    "aliases": ["custard_apple", "na", "mang_cau_ta"],
     "profile": {
       "ripeness_type": "custard_apple",
       "sweetness_default": "Chua ngọt dịu dai",

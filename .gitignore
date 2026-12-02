@@ -23,6 +23,10 @@ models/*.onnx
 
 # Datasets
 datasets/fruits/
+datasets/fruits_v2/accepted/
+datasets/fruits_v2/quarantined/
+datasets/fruits_v2/excluded_from_class/
+datasets/fruits_v2/needs_manual_review/
 datasets/*.zip
 datasets/*.tar.gz
 !datasets/README.md

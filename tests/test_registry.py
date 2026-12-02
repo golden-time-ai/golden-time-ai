@@ -33,6 +33,22 @@ def test_registry_lookups():
 
     assert fruit_registry.match_any("khong_ton_tai") is None
 
+    # Taxonomic cleanup: soursop và citrus không còn là alias tự động
+    assert fruit_registry.match_any("soursop") is None
+    assert fruit_registry.match_any("citrus") is None
+
+    # Các alias hợp lệ vẫn ánh xạ chính xác
+    for alias in ("custard_apple", "na", "mang_cau_ta"):
+        matched = fruit_registry.match_any(alias)
+        assert matched is not None and matched.class_id == "mang_cau"
+
+    for alias in ("orange", "cam"):
+        matched = fruit_registry.match_any(alias)
+        assert matched is not None and matched.class_id == "cam_sanh"
+
+    # ripeness_type của cam_sanh phải giữ nguyên "citrus"
+    assert cam.profile["ripeness_type"] == "citrus"
+
 
 def test_registry_rejects_duplicate_id(tmp_path):
     """Kiểm tra registry từ chối file có class_id trùng lặp."""

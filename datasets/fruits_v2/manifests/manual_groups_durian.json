@@ -1,0 +1,250 @@
+{
+  "schema_version": "v2_manual_groups_durian_1.0",
+  "dataset_source": "durian_dslr_local",
+  "source_origin": "EXTERNAL",
+  "rights_note": "Split-isolation grouping sidecar only; does NOT assert physical-fruit identity and does NOT grant legal, commercial, or redistribution rights. rights_clearance_status remains UNKNOWN and uploader_rights_status remains UNVERIFIED.",
+  "policy_reference": "CHECKPOINT_5E_1",
+  "clusters": [
+    {
+      "manual_cluster_id": "durian_owner_grp_5d7",
+      "class_name": "sau_rieng",
+      "source_id": "durian_dslr_local",
+      "grouping_method": "OWNER_CONSERVATIVE_SPLIT_ISOLATION",
+      "owner_decision_ref": "CP5E1-DURIAN-5D7",
+      "review_status": "OWNER_APPROVED_SPLIT_GROUP",
+      "approved_by": "owner",
+      "physical_specimen_verified": false,
+      "external_specimen_ids": [
+        "27-09-2023_DSLR_CLASS2-MIDRIPE_5D-7"
+      ],
+      "group_rationale": "Owner-approved conservative split-isolation grouping uniting all 15 Part 1 and Part 2 records sharing the external 5D-7 specimen token into one indivisible split group to prevent leakage across TRAIN/VAL/TEST without asserting that all images depict the same physical fruit.",
+      "source_provenance": {
+        "external_manifest": "datasets/manifest_phase4_sau_rieng.json",
+        "source_folders": [
+          "Durian Samples/27 September 2023 Part 1",
+          "Durian Samples/27 September 2023 Part 2"
+        ]
+      },
+      "members": [
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0035.jpg",
+          "sha256": "5b665496e754f80dd897ec2080ab996618aa65e8d179b4c889f6b1b03b337c35"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0036.jpg",
+          "sha256": "d11680049e723e688bff29ddf1c992b6e551d945d6a5d3343b9bc13998dd791d"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0037.jpg",
+          "sha256": "db19bf24b25a4b1df66f0fc9e27aa9be92347d60fb18768b957270e1b671518a"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0038.jpg",
+          "sha256": "f49123c44042ac6d7914b1a77b87cae3ca4b78f151f834b3086e02cae02229a7"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0039.jpg",
+          "sha256": "26717af132fdf29915ea12421d3067e03ec9f8378568265e916807c4e3c8238b"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0040.jpg",
+          "sha256": "4c29dfa98c9c3ac46b0d4cfc9ab8e645a764c15ae4dc28c2119e0f638adaa68d"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0041.jpg",
+          "sha256": "a382e3bd7d26079897bfdc7872b8ae2a828ff2f814deec09166df722e7245dec"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0042.jpg",
+          "sha256": "92fc30a3356e9bae15fdc0f46a7f7e2d09d104de611bb9f67ec8dab0e58b79e0"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0043.jpg",
+          "sha256": "7816d716668b8636a3bf9a860494794645eb60057007f3e023b6d455f9ee5ab1"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0044.jpg",
+          "sha256": "4b29a239585079df15bf61a7e10d0d37192bccf76af6ca3052434a4578a410bf"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0045.jpg",
+          "sha256": "3914d2b0dbed239b5925eee7136908dfa59c875ad52baccb359d644f4b61671c"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0046.jpg",
+          "sha256": "45a3105938ffb2695b33e13e421885b735fb4b5c6b8138f7bf8c4f003d594b51"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0047.jpg",
+          "sha256": "bbdaa5af4ba6b684baa25615344cf8076b96d31ae5cc080f722a6cb24a4f03a3"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0048.jpg",
+          "sha256": "67c4fbcd5a98929a64ab966121797297c442539be5daf60bb93d1672a741a06d"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0049.jpg",
+          "sha256": "0cea929fa8c98d555c8e68238622c98589f5b7b2f729a4d56bfc5d02797518bd"
+        }
+      ]
+    },
+    {
+      "manual_cluster_id": "durian_owner_grp_24oct2023_class3",
+      "class_name": "sau_rieng",
+      "source_id": "durian_dslr_local",
+      "grouping_method": "OWNER_CONSERVATIVE_SPLIT_ISOLATION",
+      "owner_decision_ref": "CP5E1-DURIAN-24OCT2023",
+      "review_status": "OWNER_APPROVED_SPLIT_GROUP",
+      "approved_by": "owner",
+      "physical_specimen_verified": false,
+      "external_specimen_ids": [
+        "24-10-2023_CLASS3"
+      ],
+      "group_rationale": "Owner-approved conservative split-isolation grouping uniting all 34 October 24 records into one indivisible split group to prevent leakage across TRAIN/VAL/TEST without asserting that all images depict the same physical fruit.",
+      "source_provenance": {
+        "external_manifest": "datasets/manifest_phase4_sau_rieng.json",
+        "source_folders": [
+          "Durian Samples/24 October 2023"
+        ]
+      },
+      "members": [
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0001.jpg",
+          "sha256": "e810b0f356ffd6d5491e7e74e056563dc8136ef33ced15e06d4879f788a9742a"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0002.jpg",
+          "sha256": "b08430f9f752b6ad618039b06546f1c67244ef7c5c7d6df767b53cec556eacec"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0003.jpg",
+          "sha256": "6f411c58b5479047688b850bb971f837fafa2a90d932e5bbcfa1f2497834b7ab"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0004.jpg",
+          "sha256": "937c7fa365413d1dbf9a5e567c4329b8137dd99485238e2f840719fe93f4ec1e"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0005.jpg",
+          "sha256": "949260b901fc63fc236b772d9c79dccf8de4681e7f84170336458fd22f3d430b"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0006.jpg",
+          "sha256": "7e17c77a56ba1340cb4d84b67a75ea08234d2a90bc024fb195dfbe0c7b71f953"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0007.jpg",
+          "sha256": "eab434d58c644b0bf7104ec8dfe00c7c5b41c4d9d59c7ff3f56e0477cf41c0b9"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0008.jpg",
+          "sha256": "2cdf16c4d72e438a043cd058ddb5121108be6711b9a25223fdd206290b0a39b6"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0009.jpg",
+          "sha256": "5c55dea95107a75c6d9ddefe682ef76726accfe18eeb34f157d9b2ad83f4e469"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0010.jpg",
+          "sha256": "368ceb1d362a9b8412a07d59d6b413f24a41011019313bbd7eb5dacf91d1f980"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0011.jpg",
+          "sha256": "275676a371a1e055510e01b65200d3206ea42891d88ac25791238f8cac0806b9"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0012.jpg",
+          "sha256": "1b8474dbf7155ce8a06abc729a9ecdff1cb0c72948c9bcfdd6fc38f723c0475f"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0013.jpg",
+          "sha256": "08a76c6e376fe6b3d3058e199f7ca95e198239b36648e789692792e2937d0022"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0014.jpg",
+          "sha256": "d9f0e4202985fc9f37f1d8328b1995d78356a1e621b9c157354dcd3475cd5f1d"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0015.jpg",
+          "sha256": "54c33db8a9cd804285737f172a8fe09c5a44a6f79d684eec48b1b218b96c26ab"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0016.jpg",
+          "sha256": "8debe83062b9acefd8645dd94dd10be675845cbc26438b4fb55bad7418de7b48"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0017.jpg",
+          "sha256": "422019b88b2deaeef79f91488ceff3d4ef2fe057b6257bcd4e6b52f8906d89d1"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0018.jpg",
+          "sha256": "d8cc8b7cab2ebf427fa524e729061a82a84a99ce16130f6e6aa5853d3e70a577"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0019.jpg",
+          "sha256": "cbdb7634e95a8a3d8b61068edf5771edcd232082ba3fc5907fdddcf21203549c"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0020.jpg",
+          "sha256": "0061c08dc36b1e305ba016dda4f5e3417b96b8fd8b16a12a19f851df70737f85"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0021.jpg",
+          "sha256": "bf0e962fc01e0fa75ebbd4cffef12dfbeaa136f0afafe13c3f795d42e719e614"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0022.jpg",
+          "sha256": "fccbdb128cfeefcf1401c6dfa65a8d64270a17ccc5a232afb91f1907b12a9f76"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0023.jpg",
+          "sha256": "4e29f9103191eff24a2dc366ba59041f999c6a6dd351066018638eb5b47e3d4c"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0024.jpg",
+          "sha256": "12a62315f34923c79e380e5f3d78e56fb5abd1f57e41e4fd3913594232dc4ed4"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0025.jpg",
+          "sha256": "3a265d01f3e887278966a71debb14458c83ecae5c4c65cb10e4a960688a2c7e5"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0026.jpg",
+          "sha256": "192abed4c020bdfb005474667b79759d47f83a3afe2f91d3d3f3e28fe3e71f1b"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0027.jpg",
+          "sha256": "27f97704b856c8faad667be444649abec0e80fcdc2734133ce03b5b0b15bc8fb"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0028.jpg",
+          "sha256": "f42955aa055703c90d5f8834411980173f5a17b2c003a49a97187125841a5695"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0029.jpg",
+          "sha256": "d816469820d4e131d7f9d2939f3032ff89cfe854aeed411c1fdedd7bc555ce1b"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0030.jpg",
+          "sha256": "cc769c9897fad92eb22f0d4c6c863ced202a2b999aa39c592230dbe5523dee16"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0031.jpg",
+          "sha256": "c97c10963abe2dcc4e692720a1128bf57d2ebf59dfb53e354b4f43ba08cb5d15"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0032.jpg",
+          "sha256": "3fc0f0010199ed0ed781df9bd61422b8121dc98910fa7e95f9e6e220972ed99e"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0033.jpg",
+          "sha256": "0ae199f8035d456c55a46f5bb11183cf740618f5d73f44688c3ebf76ec590e07"
+        },
+        {
+          "staging_image_id": "val/sau_rieng/sau_rieng_dslr_val_0034.jpg",
+          "sha256": "25dc1d792ff1654c52b9ebedac85afbffc185f067003337dac2ab1cbad791342"
+        }
+      ]
+    }
+  ]
+}

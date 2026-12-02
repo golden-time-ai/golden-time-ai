@@ -34,11 +34,15 @@ class FruitClassifier:
 
         # Trường hợp 1: Mô hình đã được fine-tune trực tiếp trên danh mục tùy biến
         if self.loader.is_custom:
-            top_prob, top_idx = torch.topk(probabilities, 1)
-            confidence = float(top_prob[0].item())
-            idx = int(top_idx[0].item())
+            k = min(2, int(probabilities.shape[0]))
+            top_probs, top_indices = torch.topk(probabilities, k)
+            confidence = float(top_probs[0].item())
+            second_prob = float(top_probs[1].item()) if k > 1 else 0.0
+            idx = int(top_indices[0].item())
             active_classes = self.loader.class_names
-            if 0 <= idx < len(active_classes) and confidence >= settings.CONFIDENCE_THRESHOLD:
+            # V1.1: yêu cầu margin tối thiểu giữa top-1 và top-2 khi confidence ở vùng ranh giới
+            borderline_ambiguous = confidence < 0.45 and (confidence - second_prob) < 0.10
+            if 0 <= idx < len(active_classes) and confidence >= settings.CONFIDENCE_THRESHOLD and not borderline_ambiguous:
                 return active_classes[idx], round(confidence, 4)
             # Không đủ độ tin cậy hoặc ngoài phân phối
             return "Chưa nhận diện được", round(confidence, 4)

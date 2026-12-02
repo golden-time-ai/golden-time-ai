@@ -1,0 +1,434 @@
+{
+  "schema_version": "v2_provenance_registry_1.0",
+  "governance_note": "Provenance record and V2 split-policy input only; NOT a legal determination or a grant of rights. Existing staging_manifest.csv (13 columns) and v2_split_manifest.csv (33 columns) schemas are preserved unchanged.",
+  "sources": [
+    {
+      "source_id": "durian_dslr_local",
+      "source_origin": "EXTERNAL",
+      "source_url": "UNKNOWN",
+      "mirror_url": null,
+      "upstream_url": "UNKNOWN",
+      "mirror_license": null,
+      "upstream_license": "UNKNOWN",
+      "attribution": "UNKNOWN",
+      "owner_decision": "EXTERNAL",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "EXTERNAL_LOCAL_MATCHED_BY_SHA_AND_PATH_MISSING_LICENSE_AUTHOR",
+      "unresolved_questions": [
+        "463 images in staging_manifest.csv match datasets/manifest_phase4_sau_rieng.json 1:1 by sha256 and dest_path (raw D:\\Downloads\\Durian Samples has Canon EOS M50m2/200D II EXIF with empty Artist and Copyright; staging strips EXIF).",
+        "Missing original collector/author identity, public/external acquisition URL, license, consent, and rights grant.",
+        "Specimen ID integration deferred (not imported into 5D-A staging/manifests); ambiguous Part 1 vs Part 2 5D-7 collision (15 images) and monolithic 24-10-2023_CLASS3 grouping (34 images) remain unresolved."
+      ]
+    },
+    {
+      "source_id": "hf:PedroSampaio/fruits-360",
+      "source_origin": "EXTERNAL_HF_MIRROR",
+      "source_url": "https://huggingface.co/datasets/PedroSampaio/fruits-360",
+      "mirror_url": "https://huggingface.co/datasets/PedroSampaio/fruits-360",
+      "upstream_url": "https://github.com/fruits-360",
+      "mirror_license": "MIT",
+      "upstream_license": "MIT and CC BY-SA 4.0 (divergent upstream declaration vs HF mirror)",
+      "attribution": "Mihai Oltean and Horea Mureșan (upstream Fruits-360); PedroSampaio (Hugging Face mirror)",
+      "owner_decision": "TRAIN_ONLY",
+      "source_lock_policy": "TRAIN_ONLY",
+      "allowed_splits": [
+        "TRAIN"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "MIRROR_UPSTREAM_LICENSE_DIVERGENCE_PRESERVED",
+      "unresolved_questions": [
+        "HF mirror declares MIT while upstream Fruits-360 evidence includes both MIT and CC BY-SA 4.0 (potential ShareAlike copyleft obligations).",
+        "Attribution to Mihai Oltean and Horea Mureșan required; legal rights remain UNKNOWN/UNVERIFIED without formal clearance.",
+        "Mandatory TRAIN_ONLY studio-background lock: VAL and TEST splits strictly prohibited."
+      ]
+    },
+    {
+      "source_id": "hf:darthraider/fruit-ripeness-detection-dataset",
+      "source_origin": "EXTERNAL_HF_MIRROR",
+      "source_url": "https://huggingface.co/datasets/darthraider/fruit-ripeness-detection-dataset",
+      "mirror_url": "https://huggingface.co/datasets/darthraider/fruit-ripeness-detection-dataset",
+      "upstream_url": "https://data.mendeley.com/datasets/y3649cmgg6/3",
+      "mirror_license": "Apache-2.0",
+      "upstream_license": "CC BY 4.0 (Mendeley Data y3649cmgg6/3)",
+      "attribution": "Abhijeet Sutar, Aishwarya Naikare, Parul Jadhav, Rupali Kute (upstream Mendeley Data y3649cmgg6/3); darthraider (Hugging Face mirror uploader)",
+      "owner_decision": "TRAIN_ONLY",
+      "source_lock_policy": "TRAIN_ONLY",
+      "allowed_splits": [
+        "TRAIN"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "MIRROR_UPSTREAM_LICENSE_DIVERGENCE_PRESERVED",
+      "unresolved_questions": [
+        "HF mirror declares Apache-2.0 while upstream Mendeley y3649cmgg6/3 declares CC BY 4.0; mirror tag is NOT proof that mirror uploader owns every image.",
+        "Legal rights clearance remains UNKNOWN and uploader_rights_status remains UNVERIFIED.",
+        "Mandatory TRAIN_ONLY lock per Owner decision: VAL and TEST splits strictly prohibited."
+      ]
+    },
+    {
+      "source_id": "kaggle:mhantor/guava-fruit-disease",
+      "source_origin": "EXTERNAL_KAGGLE",
+      "source_url": "https://www.kaggle.com/datasets/mhantor/guava-fruit-disease",
+      "mirror_url": null,
+      "upstream_url": "https://www.kaggle.com/datasets/mhantor/guava-fruit-disease",
+      "mirror_license": null,
+      "upstream_license": "UNKNOWN (Kaggle sidebar unconfirmed without login)",
+      "attribution": "UNVERIFIED (Kaggle dataset uploader mhantor; original image copyright holder unverified)",
+      "owner_decision": "EXCLUDE",
+      "source_lock_policy": "OWNER_EXCLUDED",
+      "allowed_splits": [],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "evidence_status": "MISSING_OR_UNVERIFIED_LICENSE_EVIDENCE",
+      "unresolved_questions": [
+        "License could not be verified without Kaggle authentication during 5C audit.",
+        "Marked OWNER_REVIEW and excluded from candidate split manifests and training until Owner provides verified license evidence."
+      ]
+    },
+    {
+      "source_id": "kaggle_densu341_local_extracted",
+      "source_origin": "EXTERNAL_LOCAL_EXTRACTED",
+      "source_url": "UNKNOWN",
+      "mirror_url": "https://huggingface.co/datasets/Densu341/Fresh-rotten-fruit",
+      "upstream_url": "UNKNOWN",
+      "mirror_license": "OpenRAIL (HF Densu341/Fresh-rotten-fruit card)",
+      "upstream_license": "UNKNOWN",
+      "attribution": "UNVERIFIED (Densu341 HF mirror; staging_manifest.csv source_filename=UNAVAILABLE_PER_FILE_NAME across all 900 rows)",
+      "owner_decision": "EXCLUDE",
+      "source_lock_policy": "OWNER_EXCLUDED",
+      "allowed_splits": [],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "evidence_status": "MISSING_PER_FILE_PROVENANCE_AND_UNVERIFIED_UPSTREAM",
+      "unresolved_questions": [
+        "All 900 staging rows lack per-file source_filename (UNAVAILABLE_PER_FILE_NAME); 300 cam_sanh remain in needs_manual_review.",
+        "Canonical Kaggle URL absent in 5C verification; only visual similarity to Sriram Reddy Kalluri noted without proof.",
+        "Owner decision EXCLUDE: excluded from candidate manifests and training while preserving staging rows untouched."
+      ]
+    },
+    {
+      "source_id": "mendeley:6n9zbrp75r/1",
+      "source_origin": "EXTERNAL_MENDELEY",
+      "source_url": "https://data.mendeley.com/datasets/6n9zbrp75r/1",
+      "mirror_url": null,
+      "upstream_url": "https://data.mendeley.com/datasets/6n9zbrp75r/1",
+      "mirror_license": null,
+      "upstream_license": "CC BY 4.0",
+      "attribution": "UNKNOWN (Mendeley Data dataset 6n9zbrp75r/1 — LADD Litchi Freshness Dataset; author citation to be archived before V3 clearance)",
+      "owner_decision": "STANDARD",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "ONLINE_LICENSE_CC_BY_4_0_VERIFIED_PENDING_V3_ATTRIBUTION_AND_SIGNATURES",
+      "unresolved_questions": [
+        "Archive full Mendeley author citation/DOI metadata, uploader_rights verification, and grouping evidence before V3 ELIGIBLE promotion."
+      ]
+    },
+    {
+      "source_id": "mendeley:7mgj5bvp5h",
+      "source_origin": "EXTERNAL_MENDELEY",
+      "source_url": "https://data.mendeley.com/datasets/7mgj5bvp5h",
+      "mirror_url": null,
+      "upstream_url": "https://data.mendeley.com/datasets/7mgj5bvp5h",
+      "mirror_license": null,
+      "upstream_license": "CC BY 4.0",
+      "attribution": "UNKNOWN (Mendeley Data dataset 7mgj5bvp5h — Papaya Freshness Classification Dataset; author citation to be archived before V3 clearance)",
+      "owner_decision": "STANDARD",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "ONLINE_LICENSE_CC_BY_4_0_VERIFIED_PENDING_V3_ATTRIBUTION_AND_SIGNATURES",
+      "unresolved_questions": [
+        "Archive full Mendeley author citation/DOI metadata, uploader_rights verification, and grouping evidence before V3 ELIGIBLE promotion."
+      ]
+    },
+    {
+      "source_id": "mendeley:bkdkc4n835/1",
+      "source_origin": "EXTERNAL_MENDELEY",
+      "source_url": "https://data.mendeley.com/datasets/bkdkc4n835/1",
+      "mirror_url": null,
+      "upstream_url": "https://data.mendeley.com/datasets/bkdkc4n835/1",
+      "mirror_license": null,
+      "upstream_license": "CC BY 4.0",
+      "attribution": "UNKNOWN (Mendeley Data dataset bkdkc4n835/1 — Guava Fruit Disease Dataset; author citation to be archived before V3 clearance)",
+      "owner_decision": "STANDARD",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "ONLINE_LICENSE_CC_BY_4_0_VERIFIED_PENDING_V3_ATTRIBUTION_AND_SIGNATURES",
+      "unresolved_questions": [
+        "Archive full Mendeley author citation/DOI metadata, uploader_rights verification, and grouping evidence before V3 ELIGIBLE promotion."
+      ]
+    },
+    {
+      "source_id": "mendeley:cfchfdpfw5/1",
+      "source_origin": "EXTERNAL_MENDELEY",
+      "source_url": "https://data.mendeley.com/datasets/cfchfdpfw5/1",
+      "mirror_url": null,
+      "upstream_url": "https://data.mendeley.com/datasets/cfchfdpfw5/1",
+      "mirror_license": null,
+      "upstream_license": "CC BY 4.0",
+      "attribution": "UNKNOWN (Mendeley Data dataset cfchfdpfw5/1 — Dragon fruit & leaf Dataset; author citation to be archived before V3 clearance)",
+      "owner_decision": "STANDARD",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "ONLINE_LICENSE_CC_BY_4_0_VERIFIED_PENDING_V3_ATTRIBUTION_AND_SIGNATURES",
+      "unresolved_questions": [
+        "Archive full Mendeley author citation/DOI metadata, uploader_rights verification, and grouping evidence before V3 ELIGIBLE promotion."
+      ]
+    },
+    {
+      "source_id": "mendeley:jtgh2885yf/2",
+      "source_origin": "EXTERNAL_MENDELEY",
+      "source_url": "https://data.mendeley.com/datasets/jtgh2885yf/2",
+      "mirror_url": null,
+      "upstream_url": "https://data.mendeley.com/datasets/jtgh2885yf/2",
+      "mirror_license": null,
+      "upstream_license": "CC BY 4.0",
+      "attribution": "UNKNOWN (Mendeley Data dataset jtgh2885yf/2 — Sugar Apples / Custard Apples Disease Dataset; author citation to be archived before V3 clearance)",
+      "owner_decision": "STANDARD",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "ONLINE_LICENSE_CC_BY_4_0_VERIFIED_PENDING_V3_ATTRIBUTION_AND_SIGNATURES",
+      "unresolved_questions": [
+        "Archive full Mendeley author citation/DOI metadata, uploader_rights verification, and grouping evidence before V3 ELIGIBLE promotion."
+      ]
+    },
+    {
+      "source_id": "mendeley:x84p2g3k6z/1",
+      "source_origin": "EXTERNAL_MENDELEY",
+      "source_url": "https://data.mendeley.com/datasets/x84p2g3k6z/1",
+      "mirror_url": null,
+      "upstream_url": "https://data.mendeley.com/datasets/x84p2g3k6z/1",
+      "mirror_license": null,
+      "upstream_license": "CC BY 4.0",
+      "attribution": "UNKNOWN (Mendeley Data dataset x84p2g3k6z/1 — Guava Leaves and Fruits Dataset; author citation to be archived before V3 clearance)",
+      "owner_decision": "STANDARD",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "ONLINE_LICENSE_CC_BY_4_0_VERIFIED_PENDING_V3_ATTRIBUTION_AND_SIGNATURES",
+      "unresolved_questions": [
+        "Archive full Mendeley author citation/DOI metadata, uploader_rights verification, and grouping evidence before V3 ELIGIBLE promotion."
+      ]
+    },
+    {
+      "source_id": "roboflow:fyp-rop97/pineapple-disease-be16e",
+      "source_origin": "EXTERNAL_ROBOFLOW",
+      "source_url": "https://universe.roboflow.com/fyp-rop97/pineapple-disease-be16e",
+      "mirror_url": null,
+      "upstream_url": "https://universe.roboflow.com/fyp-rop97/pineapple-disease-be16e",
+      "mirror_license": null,
+      "upstream_license": "CC BY 4.0",
+      "attribution": "UNVERIFIED (Roboflow Universe workspace fyp-rop97; uploader copyright holder unverified)",
+      "owner_decision": "STANDARD",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "ONLINE_LICENSE_CC_BY_4_0_VERIFIED_PENDING_UPLOADER_RIGHTS_AND_ATTRIBUTION",
+      "unresolved_questions": [
+        "Verify Roboflow uploader rights/authorship and capture specimen grouping before V3 ELIGIBLE clearance."
+      ]
+    },
+    {
+      "source_id": "roboflow:kraevees-workspace/jackfruit-disease-detection-4j3xw-otl5h",
+      "source_origin": "EXTERNAL_ROBOFLOW",
+      "source_url": "https://universe.roboflow.com/kraevees-workspace/jackfruit-disease-detection-4j3xw-otl5h",
+      "mirror_url": null,
+      "upstream_url": "https://universe.roboflow.com/kraevees-workspace/jackfruit-disease-detection-4j3xw-otl5h",
+      "mirror_license": null,
+      "upstream_license": "UNKNOWN (Roboflow page unavailable/deleted or private during 5C audit)",
+      "attribution": "UNVERIFIED (Roboflow Universe workspace kraevees-workspace)",
+      "owner_decision": "EXCLUDE",
+      "source_lock_policy": "OWNER_EXCLUDED",
+      "allowed_splits": [],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "evidence_status": "MISSING_OR_UNAVAILABLE_LICENSE_EVIDENCE",
+      "unresolved_questions": [
+        "Source project unavailable/private or deleted at URL during 5C audit; license cannot be confirmed.",
+        "Marked OWNER_REVIEW and excluded from candidate manifests and training."
+      ]
+    },
+    {
+      "source_id": "roboflow:nguyn-nht-thnh/trai-mit",
+      "source_origin": "EXTERNAL_ROBOFLOW",
+      "source_url": "https://universe.roboflow.com/nguyn-nht-thnh/trai-mit",
+      "mirror_url": null,
+      "upstream_url": "https://universe.roboflow.com/nguyn-nht-thnh/trai-mit",
+      "mirror_license": null,
+      "upstream_license": "CC BY 4.0",
+      "attribution": "UNVERIFIED (Roboflow Universe workspace nguyn-nht-thnh; uploader copyright holder unverified)",
+      "owner_decision": "STANDARD",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "ONLINE_LICENSE_CC_BY_4_0_VERIFIED_PENDING_UPLOADER_RIGHTS_AND_ATTRIBUTION",
+      "unresolved_questions": [
+        "Verify Roboflow uploader rights/authorship and capture specimen grouping before V3 ELIGIBLE clearance."
+      ]
+    },
+    {
+      "source_id": "roboflow:nitin-kf5wx/jackfruit-shape",
+      "source_origin": "EXTERNAL_ROBOFLOW",
+      "source_url": "https://universe.roboflow.com/nitin-kf5wx/jackfruit-shape",
+      "mirror_url": null,
+      "upstream_url": "https://universe.roboflow.com/nitin-kf5wx/jackfruit-shape",
+      "mirror_license": null,
+      "upstream_license": "CC BY 4.0",
+      "attribution": "UNVERIFIED (Roboflow Universe workspace nitin-kf5wx; uploader copyright holder unverified)",
+      "owner_decision": "STANDARD",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "ONLINE_LICENSE_CC_BY_4_0_VERIFIED_PENDING_UPLOADER_RIGHTS_AND_ATTRIBUTION",
+      "unresolved_questions": [
+        "Verify Roboflow uploader rights/authorship and capture specimen grouping before V3 ELIGIBLE clearance."
+      ]
+    },
+    {
+      "source_id": "roboflow:nixon-saises/jackfruit-healthy-disease",
+      "source_origin": "EXTERNAL_ROBOFLOW",
+      "source_url": "https://universe.roboflow.com/nixon-saises/jackfruit-healthy-disease",
+      "mirror_url": null,
+      "upstream_url": "https://universe.roboflow.com/nixon-saises/jackfruit-healthy-disease",
+      "mirror_license": null,
+      "upstream_license": "UNKNOWN (URL redirected/returned slug mismatch jackfruit-maj1o-ejsjg during 5C audit)",
+      "attribution": "UNVERIFIED (Roboflow Universe workspace nixon-saises)",
+      "owner_decision": "EXCLUDE",
+      "source_lock_policy": "OWNER_EXCLUDED",
+      "allowed_splits": [],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "evidence_status": "MISSING_OR_UNCONFIRMED_SLUG_MISMATCH_EVIDENCE",
+      "unresolved_questions": [
+        "Recorded URL resolved to a different project slug (jackfruit-maj1o-ejsjg) during 5C audit; provenance/license unconfirmed.",
+        "Marked OWNER_REVIEW and excluded from candidate manifests and training."
+      ]
+    },
+    {
+      "source_id": "roboflow:pinapple-defects/pineapple-defect-detection-2-rygms",
+      "source_origin": "EXTERNAL_ROBOFLOW",
+      "source_url": "https://universe.roboflow.com/pinapple-defects/pineapple-defect-detection-2-rygms",
+      "mirror_url": null,
+      "upstream_url": "https://universe.roboflow.com/pinapple-defects/pineapple-defect-detection-2-rygms",
+      "mirror_license": null,
+      "upstream_license": "CC BY 4.0",
+      "attribution": "UNVERIFIED (Roboflow Universe workspace pinapple-defects; uploader copyright holder unverified)",
+      "owner_decision": "STANDARD",
+      "source_lock_policy": "NONE",
+      "allowed_splits": [
+        "TRAIN",
+        "VAL",
+        "TEST"
+      ],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "academic_waiver_status": "OWNER_DECLARED_INTERNAL_ACADEMIC_WAIVER",
+      "academic_waiver_scope": "INTERNAL_TRAINING_ONLY_NO_REDISTRIBUTION",
+      "evidence_status": "ONLINE_LICENSE_CC_BY_4_0_VERIFIED_PENDING_UPLOADER_RIGHTS_AND_ATTRIBUTION",
+      "unresolved_questions": [
+        "Verify Roboflow uploader rights/authorship and capture specimen grouping before V3 ELIGIBLE clearance."
+      ]
+    },
+    {
+      "source_id": "roboflow:pineapple-quality-and-size-classification/fresh-and-rotten-iayrs",
+      "source_origin": "EXTERNAL_ROBOFLOW",
+      "source_url": "https://universe.roboflow.com/pineapple-quality-and-size-classification/fresh-and-rotten-iayrs",
+      "mirror_url": null,
+      "upstream_url": "https://universe.roboflow.com/pineapple-quality-and-size-classification/fresh-and-rotten-iayrs",
+      "mirror_license": null,
+      "upstream_license": "UNKNOWN (Roboflow license badge unconfirmed during 5C audit)",
+      "attribution": "UNVERIFIED (Roboflow Universe workspace pineapple-quality-and-size-classification)",
+      "owner_decision": "EXCLUDE",
+      "source_lock_policy": "OWNER_EXCLUDED",
+      "allowed_splits": [],
+      "rights_clearance_status": "UNKNOWN",
+      "uploader_rights_status": "UNVERIFIED",
+      "evidence_status": "UNCONFIRMED_LICENSE_BADGE_EVIDENCE",
+      "unresolved_questions": [
+        "License badge was not confirmed during 5C audit.",
+        "Marked OWNER_REVIEW and excluded from candidate manifests and training."
+      ]
+    }
+  ]
+}

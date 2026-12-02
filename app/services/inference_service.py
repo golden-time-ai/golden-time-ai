@@ -45,6 +45,21 @@ class InferenceService:
 
         # 1 & 2. Kiểm tra và mở ảnh
         image = self.image_service.validate_and_load(image_bytes, declared_content_type)
+        is_valid_input, input_warning = self.image_service.assess_input_quality(image)
+        if not is_valid_input:
+            logger.info("V1.1 Input Guard từ chối ảnh không hợp lệ: %s", input_warning)
+            return AnalysisResponse(
+                fruitName="Chưa nhận diện được",
+                qualityScore=0,
+                freshnessScore=0,
+                ripenessLabel="Không xác định",
+                sweetnessLabel="Chưa có dữ liệu",
+                useWithin="Không xác định",
+                qualityWarning=input_warning,
+                suggestion="Vui lòng chụp lại ảnh rõ nét, đủ ánh sáng và cận cảnh loại trái cây.",
+                confidence=0.0,
+            )
+
         visual_features = self.image_service.extract_visual_features(image)
 
         # 3. Chuyển tensor và dự đoán phân loại

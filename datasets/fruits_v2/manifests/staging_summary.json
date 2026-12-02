@@ -1,0 +1,197 @@
+{
+  "v1_total_images": 5739,
+  "v2_staged_total_images": 5739,
+  "taxonomy_status_counts": {
+    "accepted": 5053,
+    "excluded_from_class": 386,
+    "needs_manual_review": 300
+  },
+  "quality_status_counts": {
+    "accepted": 5726,
+    "quarantined": 13
+  },
+  "reason_counts": {
+    "verified_source_class_match:hf:PedroSampaio/fruits-360": 2612,
+    "wrong_class_taxonomy_clementine_or_mandarine_not_orange": 220,
+    "densu341_unverified_per_file_source_suspected_citrus_mix_or_noise": 300,
+    "verified_source_class_match:hf:darthraider/fruit-ripeness-detection-dataset": 160,
+    "verified_source_class_match:kaggle_densu341_local_extracted": 600,
+    "verified_source_class_match:mendeley:7mgj5bvp5h": 136,
+    "verified_source_class_match:roboflow:fyp-rop97/pineapple-disease-be16e": 26,
+    "verified_source_class_match:mendeley:jtgh2885yf/2": 300,
+    "verified_source_class_match:roboflow:nguyn-nht-thnh/trai-mit": 205,
+    "under_resolution_min_dim_lt_150px": 3,
+    "verified_source_class_match:roboflow:nitin-kf5wx/jackfruit-shape": 18,
+    "verified_source_class_match:roboflow:nixon-saises/jackfruit-healthy-disease": 29,
+    "verified_source_class_match:roboflow:kraevees-workspace/jackfruit-disease-detection-4j3xw-otl5h": 45,
+    "verified_source_class_match:mendeley:x84p2g3k6z/1": 51,
+    "verified_source_class_match:durian_dslr_local": 463,
+    "wrong_class_taxonomy_opuntia_not_dragon_fruit": 166,
+    "verified_hf_fruits360_pitahaya_red": 54,
+    "verified_visual_mendeley_hylocereus": 80,
+    "verified_source_class_match:mendeley:6n9zbrp75r/1": 134,
+    "verified_source_class_match:roboflow:pineapple-quality-and-size-classification/fresh-and-rotten-iayrs": 17,
+    "grayscale_image_in_rgb_dataset": 10,
+    "verified_source_class_match:roboflow:pinapple-defects/pineapple-defect-detection-2-rygms": 27,
+    "verified_source_class_match:mendeley:bkdkc4n835/1": 50,
+    "verified_source_class_match:kaggle:mhantor/guava-fruit-disease": 33
+  },
+  "source_name_counts": {
+    "hf:PedroSampaio/fruits-360": 3052,
+    "kaggle_densu341_local_extracted": 900,
+    "hf:darthraider/fruit-ripeness-detection-dataset": 160,
+    "mendeley:7mgj5bvp5h": 136,
+    "roboflow:fyp-rop97/pineapple-disease-be16e": 26,
+    "mendeley:jtgh2885yf/2": 300,
+    "roboflow:nguyn-nht-thnh/trai-mit": 207,
+    "roboflow:kraevees-workspace/jackfruit-disease-detection-4j3xw-otl5h": 46,
+    "roboflow:nitin-kf5wx/jackfruit-shape": 18,
+    "roboflow:nixon-saises/jackfruit-healthy-disease": 29,
+    "mendeley:x84p2g3k6z/1": 51,
+    "durian_dslr_local": 463,
+    "mendeley:cfchfdpfw5/1": 80,
+    "mendeley:6n9zbrp75r/1": 134,
+    "roboflow:pineapple-quality-and-size-classification/fresh-and-rotten-iayrs": 27,
+    "roboflow:pinapple-defects/pineapple-defect-detection-2-rygms": 27,
+    "mendeley:bkdkc4n835/1": 50,
+    "kaggle:mhantor/guava-fruit-disease": 33
+  },
+  "v1_15_classes_subset_total": 5163,
+  "per_class": {
+    "bo": {
+      "total": 220,
+      "accepted": 220,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "buoi": {
+      "total": 153,
+      "accepted": 153,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "cam_sanh": {
+      "total": 520,
+      "accepted": 0,
+      "needs_manual_review": 300,
+      "excluded_from_class": 220,
+      "quarantined": 0
+    },
+    "chom_chom": {
+      "total": 164,
+      "accepted": 164,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "chuoi": {
+      "total": 600,
+      "accepted": 600,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "dau_tay": {
+      "total": 220,
+      "accepted": 220,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "du_du": {
+      "total": 300,
+      "accepted": 300,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "dua": {
+      "total": 300,
+      "accepted": 290,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 10
+    },
+    "dua_hau": {
+      "total": 157,
+      "accepted": 157,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "mang_cau": {
+      "total": 300,
+      "accepted": 300,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "mang_cut": {
+      "total": 102,
+      "accepted": 102,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "mit": {
+      "total": 300,
+      "accepted": 297,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 3
+    },
+    "nho": {
+      "total": 220,
+      "accepted": 220,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "oi": {
+      "total": 300,
+      "accepted": 300,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "sau_rieng": {
+      "total": 463,
+      "accepted": 463,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "tao": {
+      "total": 520,
+      "accepted": 520,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "thanh_long": {
+      "total": 300,
+      "accepted": 134,
+      "needs_manual_review": 0,
+      "excluded_from_class": 166,
+      "quarantined": 0
+    },
+    "vai": {
+      "total": 300,
+      "accepted": 300,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    },
+    "xoai": {
+      "total": 300,
+      "accepted": 300,
+      "needs_manual_review": 0,
+      "excluded_from_class": 0,
+      "quarantined": 0
+    }
+  },
+  "manifest_csv": "datasets/fruits_v2/manifests/staging_manifest.csv",
+  "defect_review_candidates_json": "datasets/fruits_v2/manifests/defect_review_candidates.json"
+}
